@@ -6,7 +6,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.21",
+    "time": "6.27",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -17,7 +17,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "1.29",
+    "time": "0.40",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -28,7 +28,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.12",
+    "time": "0.10",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -39,7 +39,18 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.51",
+    "time": "1.12",
+    "statusCode": 200,
+    "timeout": 30000
+  },
+  {
+    "model": "nvidia/riva-translate-4b-instruct-v2",
+    "publisher": "nvidia",
+    "modelName": "riva-translate-4b-instruct-v2",
+    "type": "chat",
+    "endpoint": "/v1/chat/completions",
+    "success": true,
+    "time": "19.85",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -50,7 +61,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.25",
+    "time": "0.17",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -61,7 +72,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "1.03",
+    "time": "0.32",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -72,7 +83,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.34",
+    "time": "0.33",
     "statusCode": 200,
     "timeout": 90000
   },
@@ -83,7 +94,7 @@
     "type": "embed",
     "endpoint": "/v1/embeddings",
     "success": true,
-    "time": "0.09",
+    "time": "0.08",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -94,7 +105,7 @@
     "type": "embed",
     "endpoint": "/v1/embeddings",
     "success": true,
-    "time": "0.29",
+    "time": "9.43",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -105,7 +116,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "11.28",
+    "time": "0.84",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -127,7 +138,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "5.66",
+    "time": "14.58",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -138,7 +149,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "32.69",
+    "time": "23.61",
     "statusCode": 200,
     "timeout": 60000
   }
