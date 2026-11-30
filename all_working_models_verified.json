@@ -6,7 +6,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "6.27",
+    "time": "0.23",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -17,7 +17,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.40",
+    "time": "0.80",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -28,7 +28,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.10",
+    "time": "0.09",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -39,7 +39,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "1.12",
+    "time": "13.65",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -50,7 +50,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "19.85",
+    "time": "6.65",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -72,7 +72,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.32",
+    "time": "0.43",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -83,7 +83,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.33",
+    "time": "0.35",
     "statusCode": 200,
     "timeout": 90000
   },
@@ -94,7 +94,7 @@
     "type": "embed",
     "endpoint": "/v1/embeddings",
     "success": true,
-    "time": "0.08",
+    "time": "0.09",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -105,20 +105,9 @@
     "type": "embed",
     "endpoint": "/v1/embeddings",
     "success": true,
-    "time": "9.43",
+    "time": "0.10",
     "statusCode": 200,
     "timeout": 60000
-  },
-  {
-    "model": "minimaxai/minimax-m3.1-flash",
-    "publisher": "minimaxai",
-    "modelName": "minimax-m3.1-flash",
-    "type": "chat",
-    "endpoint": "/v1/chat/completions",
-    "success": true,
-    "time": "0.84",
-    "statusCode": 200,
-    "timeout": 30000
   },
   {
     "model": "nvidia/nemotron-3.5-bolt-e4b",
@@ -127,7 +116,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.17",
+    "time": "0.27",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -138,7 +127,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "14.58",
+    "time": "0.58",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -149,7 +138,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "23.61",
+    "time": "28.55",
     "statusCode": 200,
     "timeout": 60000
   }
