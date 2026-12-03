@@ -6,7 +6,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "2.68",
+    "time": "1.06",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -17,7 +17,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.15",
+    "time": "0.52",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -28,7 +28,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.32",
+    "time": "0.82",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -39,7 +39,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.05",
+    "time": "0.13",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -50,7 +50,18 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.33",
+    "time": "0.55",
+    "statusCode": 200,
+    "timeout": 30000
+  },
+  {
+    "model": "nvidia/riva-translate-4b-instruct-v2",
+    "publisher": "nvidia",
+    "modelName": "riva-translate-4b-instruct-v2",
+    "type": "chat",
+    "endpoint": "/v1/chat/completions",
+    "success": true,
+    "time": "0.32",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -61,9 +72,20 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.16",
+    "time": "0.21",
     "statusCode": 200,
     "timeout": 30000
+  },
+  {
+    "model": "z-ai/glm-5.3-flash",
+    "publisher": "z-ai",
+    "modelName": "glm-5.3-flash",
+    "type": "chat",
+    "endpoint": "/v1/chat/completions",
+    "success": true,
+    "time": "3.65",
+    "statusCode": 200,
+    "timeout": 60000
   },
   {
     "model": "stepfun-ai/step-5-preview",
@@ -72,7 +94,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.47",
+    "time": "0.36",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -83,7 +105,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.33",
+    "time": "2.34",
     "statusCode": 200,
     "timeout": 90000
   },
@@ -94,7 +116,7 @@
     "type": "embed",
     "endpoint": "/v1/embeddings",
     "success": true,
-    "time": "0.06",
+    "time": "0.14",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -105,7 +127,7 @@
     "type": "embed",
     "endpoint": "/v1/embeddings",
     "success": true,
-    "time": "0.10",
+    "time": "2.23",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -116,7 +138,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.16",
+    "time": "0.28",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -127,8 +149,19 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "3.55",
+    "time": "2.66",
     "statusCode": 200,
     "timeout": 30000
+  },
+  {
+    "model": "thinkingmachines/inkling-2-small",
+    "publisher": "thinkingmachines",
+    "modelName": "inkling-2-small",
+    "type": "chat",
+    "endpoint": "/v1/chat/completions",
+    "success": true,
+    "time": "0.25",
+    "statusCode": 200,
+    "timeout": 60000
   }
 ]
