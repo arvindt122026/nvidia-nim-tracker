@@ -1,4 +1,5 @@
-mistralai/mistral-large-4-1t-a52b
+minimaxai/minimax-m3.1-flash
+moonshotai/kimi-k3.1-pro
 nvidia/ising-calibration-1.5-31b
 nvidia/llama-3.1-nemotron-safety-guard-8b-v3
 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning
@@ -12,4 +13,3 @@ nvidia/riva-translate-4b-instruct-v2
 poolside/laguna-xs-2.1
 stepfun-ai/step-5-preview
 thinkingmachines/inkling-2-small
-z-ai/glm-5.3-flash
