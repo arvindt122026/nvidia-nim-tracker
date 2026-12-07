@@ -6,7 +6,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.55",
+    "time": "0.75",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -17,7 +17,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.27",
+    "time": "0.28",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -28,7 +28,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "2.26",
+    "time": "0.68",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -39,7 +39,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.13",
+    "time": "0.16",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -50,7 +50,18 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.38",
+    "time": "0.69",
+    "statusCode": 200,
+    "timeout": 30000
+  },
+  {
+    "model": "nvidia/riva-translate-4b-instruct-v2",
+    "publisher": "nvidia",
+    "modelName": "riva-translate-4b-instruct-v2",
+    "type": "chat",
+    "endpoint": "/v1/chat/completions",
+    "success": true,
+    "time": "0.52",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -61,7 +72,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.21",
+    "time": "0.24",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -72,7 +83,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "25.46",
+    "time": "86.57",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -83,7 +94,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.85",
+    "time": "23.43",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -94,7 +105,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.30",
+    "time": "0.32",
     "statusCode": 200,
     "timeout": 90000
   },
@@ -116,7 +127,7 @@
     "type": "embed",
     "endpoint": "/v1/embeddings",
     "success": true,
-    "time": "71.05",
+    "time": "0.55",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -127,7 +138,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "2.72",
+    "time": "4.83",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -138,18 +149,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.22",
-    "statusCode": 200,
-    "timeout": 30000
-  },
-  {
-    "model": "mistralai/mistral-large-4-1t-a52b",
-    "publisher": "mistralai",
-    "modelName": "mistral-large-4-1t-a52b",
-    "type": "chat",
-    "endpoint": "/v1/chat/completions",
-    "success": true,
-    "time": "5.28",
+    "time": "0.29",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -160,7 +160,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.59",
+    "time": "0.65",
     "statusCode": 200,
     "timeout": 60000
   }
