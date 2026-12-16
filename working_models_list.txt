@@ -1,8 +1,5 @@
-minimaxai/minimax-m3.1-flash
 moonshotai/kimi-k3.1-pro
-nvidia/ising-calibration-1.5-31b
 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning
-nvidia/nemotron-3-ultra-550b-a55b
 nvidia/nemotron-3.5-embed-1b
 nvidia/nemotron-3.5-embed-8b
 nvidia/nemotron-3.5-lightning-30b-a3b

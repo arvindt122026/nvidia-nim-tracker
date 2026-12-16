@@ -6,20 +6,9 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.27",
+    "time": "0.28",
     "statusCode": 200,
     "timeout": 30000
-  },
-  {
-    "model": "nvidia/nemotron-3-ultra-550b-a55b",
-    "publisher": "nvidia",
-    "modelName": "nemotron-3-ultra-550b-a55b",
-    "type": "chat",
-    "endpoint": "/v1/chat/completions",
-    "success": true,
-    "time": "0.44",
-    "statusCode": 200,
-    "timeout": 60000
   },
   {
     "model": "poolside/laguna-xs-2.1",
@@ -28,20 +17,9 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.30",
+    "time": "6.32",
     "statusCode": 200,
     "timeout": 60000
-  },
-  {
-    "model": "nvidia/ising-calibration-1.5-31b",
-    "publisher": "nvidia",
-    "modelName": "ising-calibration-1.5-31b",
-    "type": "chat",
-    "endpoint": "/v1/chat/completions",
-    "success": true,
-    "time": "0.83",
-    "statusCode": 200,
-    "timeout": 30000
   },
   {
     "model": "nvidia/riva-translate-4b-instruct-v2",
@@ -50,7 +28,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.20",
+    "time": "0.21",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -61,7 +39,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.16",
+    "time": "0.24",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -72,7 +50,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "8.41",
+    "time": "32.74",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -83,7 +61,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.37",
+    "time": "1.82",
     "statusCode": 200,
     "timeout": 90000
   },
@@ -94,7 +72,7 @@
     "type": "embed",
     "endpoint": "/v1/embeddings",
     "success": true,
-    "time": "0.05",
+    "time": "0.09",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -105,20 +83,9 @@
     "type": "embed",
     "endpoint": "/v1/embeddings",
     "success": true,
-    "time": "0.09",
+    "time": "0.07",
     "statusCode": 200,
     "timeout": 60000
-  },
-  {
-    "model": "minimaxai/minimax-m3.1-flash",
-    "publisher": "minimaxai",
-    "modelName": "minimax-m3.1-flash",
-    "type": "chat",
-    "endpoint": "/v1/chat/completions",
-    "success": true,
-    "time": "1.75",
-    "statusCode": 200,
-    "timeout": 30000
   },
   {
     "model": "moonshotai/kimi-k3.1-pro",
@@ -127,7 +94,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "14.72",
+    "time": "15.44",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -138,7 +105,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.48",
+    "time": "1.82",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -149,7 +116,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.28",
+    "time": "5.05",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -160,7 +127,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.36",
+    "time": "0.44",
     "statusCode": 200,
     "timeout": 30000
   }
