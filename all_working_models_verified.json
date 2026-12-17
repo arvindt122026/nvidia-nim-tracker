@@ -6,9 +6,20 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.28",
+    "time": "0.22",
     "statusCode": 200,
     "timeout": 30000
+  },
+  {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "publisher": "nvidia",
+    "modelName": "nemotron-3-ultra-550b-a55b",
+    "type": "chat",
+    "endpoint": "/v1/chat/completions",
+    "success": true,
+    "time": "1.02",
+    "statusCode": 200,
+    "timeout": 60000
   },
   {
     "model": "poolside/laguna-xs-2.1",
@@ -17,9 +28,20 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "6.32",
+    "time": "0.09",
     "statusCode": 200,
     "timeout": 60000
+  },
+  {
+    "model": "nvidia/ising-calibration-1.5-31b",
+    "publisher": "nvidia",
+    "modelName": "ising-calibration-1.5-31b",
+    "type": "chat",
+    "endpoint": "/v1/chat/completions",
+    "success": true,
+    "time": "1.73",
+    "statusCode": 200,
+    "timeout": 30000
   },
   {
     "model": "nvidia/riva-translate-4b-instruct-v2",
@@ -28,7 +50,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.21",
+    "time": "0.23",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -39,20 +61,9 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.24",
+    "time": "0.31",
     "statusCode": 200,
     "timeout": 30000
-  },
-  {
-    "model": "stepfun-ai/step-5-preview",
-    "publisher": "stepfun-ai",
-    "modelName": "step-5-preview",
-    "type": "chat",
-    "endpoint": "/v1/chat/completions",
-    "success": true,
-    "time": "32.74",
-    "statusCode": 200,
-    "timeout": 60000
   },
   {
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
@@ -61,7 +72,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "1.82",
+    "time": "0.53",
     "statusCode": 200,
     "timeout": 90000
   },
@@ -72,7 +83,7 @@
     "type": "embed",
     "endpoint": "/v1/embeddings",
     "success": true,
-    "time": "0.09",
+    "time": "0.23",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -83,20 +94,20 @@
     "type": "embed",
     "endpoint": "/v1/embeddings",
     "success": true,
-    "time": "0.07",
+    "time": "0.12",
     "statusCode": 200,
     "timeout": 60000
   },
   {
-    "model": "moonshotai/kimi-k3.1-pro",
-    "publisher": "moonshotai",
-    "modelName": "kimi-k3.1-pro",
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "publisher": "nvidia",
+    "modelName": "nemotron-3.5-bolt-e4b",
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "15.44",
+    "time": "0.28",
     "statusCode": 200,
-    "timeout": 60000
+    "timeout": 30000
   },
   {
     "model": "thinkingmachines/inkling-2-small",
@@ -105,7 +116,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "1.82",
+    "time": "41.49",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -116,7 +127,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "5.05",
+    "time": "0.54",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -127,7 +138,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.44",
+    "time": "0.34",
     "statusCode": 200,
     "timeout": 30000
   }

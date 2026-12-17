@@ -1,14 +1,14 @@
 {
-  "testedAt": "2026-12-16T13:58:53.888Z",
+  "testedAt": "2026-12-17T09:19:21.705Z",
   "totalModels": 247,
   "tested": 247,
-  "working": 12,
-  "failed": 235,
+  "working": 13,
+  "failed": 234,
   "byType": {
     "chat": {
       "total": 212,
-      "working": 10,
-      "failed": 202
+      "working": 11,
+      "failed": 201
     },
     "rerank": {
       "total": 5,
@@ -411,7 +411,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.09",
+      "time": "0.08",
       "statusCode": 404,
       "error": "Function 'e199b43b-6c62-4a63-9379-f60e1a953236': Not found for account 'ERjEBwJ7TOfEkxCqiu48S5EAXONAAjsGq_z2vpau5yM'",
       "timeout": 60000
@@ -555,7 +555,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.04",
+      "time": "0.05",
       "statusCode": 404,
       "error": "Function id 'ec6a02a5-d259-44c8-8425-e72bfefcf2f9' version 'null': Specified function in account 'ERjEBwJ7TOfEkxCqiu48S5EAXONAAjsGq_z2vpau5yM' is not found",
       "timeout": 60000
@@ -975,7 +975,7 @@
       "type": "embed",
       "endpoint": "/v1/embeddings",
       "success": false,
-      "time": "0.08",
+      "time": "0.06",
       "statusCode": 404,
       "error": "Function '6cb5bc77-9adc-48ac-85e2-c0ebceda934f': Not found for account 'ERjEBwJ7TOfEkxCqiu48S5EAXONAAjsGq_z2vpau5yM'",
       "timeout": 30000
@@ -1995,7 +1995,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.04",
+      "time": "0.03",
       "statusCode": 410,
       "error": "The model 'aisingapore/sea-lion-7b-instruct' has reached its end of life on 2026-11-15T00:00:00Z and is no longer available.",
       "timeout": 60000
@@ -2127,7 +2127,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.07",
+      "time": "0.08",
       "statusCode": 404,
       "error": "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'ERjEBwJ7TOfEkxCqiu48S5EAXONAAjsGq_z2vpau5yM'",
       "timeout": 30000
@@ -2415,7 +2415,7 @@
       "type": "embed",
       "endpoint": "/v1/embeddings",
       "success": false,
-      "time": "0.06",
+      "time": "0.07",
       "statusCode": 404,
       "error": "Function 'b51e8011-e772-4c9a-8b02-618e99ae4467': Not found for account 'ERjEBwJ7TOfEkxCqiu48S5EAXONAAjsGq_z2vpau5yM'",
       "timeout": 30000
@@ -2451,7 +2451,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "0.28",
+      "time": "0.22",
       "statusCode": 200,
       "timeout": 30000
     },
@@ -2461,9 +2461,9 @@
       "modelName": "nemotron-3-ultra-550b-a55b",
       "type": "chat",
       "endpoint": "/v1/chat/completions",
-      "success": false,
-      "time": "100.22",
-      "error": "TIMEOUT",
+      "success": true,
+      "time": "1.02",
+      "statusCode": 200,
       "timeout": 60000
     },
     {
@@ -2473,7 +2473,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.08",
+      "time": "0.03",
       "statusCode": 410,
       "error": "The model 'nvidia/nemotron-3.5-content-safety' has reached its end of life on 2026-12-15T19:55:00Z and is no longer available.",
       "timeout": 60000
@@ -2485,7 +2485,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.11",
+      "time": "0.03",
       "statusCode": 410,
       "error": "The model 'nvidia/nemotron-4-340b-instruct' has reached its end of life on 2026-11-15T00:00:00Z and is no longer available.",
       "timeout": 60000
@@ -2665,7 +2665,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "6.32",
+      "time": "0.09",
       "statusCode": 200,
       "timeout": 60000
     },
@@ -2699,10 +2699,9 @@
       "modelName": "ising-calibration-1.5-31b",
       "type": "chat",
       "endpoint": "/v1/chat/completions",
-      "success": false,
-      "time": "0.04",
-      "statusCode": 404,
-      "error": "Function id '499210d3-3bf7-44bf-88b5-9460edfa8a38' version 'null': Specified function in account 'ERjEBwJ7TOfEkxCqiu48S5EAXONAAjsGq_z2vpau5yM' is not found",
+      "success": true,
+      "time": "1.73",
+      "statusCode": 200,
       "timeout": 30000
     },
     {
@@ -2712,7 +2711,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "0.21",
+      "time": "0.23",
       "statusCode": 200,
       "timeout": 30000
     },
@@ -2747,7 +2746,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "0.24",
+      "time": "0.31",
       "statusCode": 200,
       "timeout": 30000
     },
@@ -2794,7 +2793,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "100.25",
+      "time": "100.08",
       "error": "TIMEOUT",
       "timeout": 60000
     },
@@ -2805,7 +2804,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.14",
+      "time": "0.10",
       "statusCode": 410,
       "error": "The model 'z-ai/glm-5.3' has reached its end of life on 2026-10-28T08:00:00Z and is no longer available.",
       "timeout": 60000
@@ -2817,7 +2816,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.10",
+      "time": "0.14",
       "statusCode": 410,
       "error": "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available.",
       "timeout": 120000
@@ -2828,9 +2827,9 @@
       "modelName": "step-5-preview",
       "type": "chat",
       "endpoint": "/v1/chat/completions",
-      "success": true,
-      "time": "32.74",
-      "statusCode": 200,
+      "success": false,
+      "time": "100.05",
+      "error": "TIMEOUT",
       "timeout": 60000
     },
     {
@@ -2840,7 +2839,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "1.82",
+      "time": "0.53",
       "statusCode": 200,
       "timeout": 90000
     },
@@ -2851,7 +2850,7 @@
       "type": "embed",
       "endpoint": "/v1/embeddings",
       "success": true,
-      "time": "0.09",
+      "time": "0.23",
       "statusCode": 200,
       "timeout": 30000
     },
@@ -2862,7 +2861,7 @@
       "type": "embed",
       "endpoint": "/v1/embeddings",
       "success": true,
-      "time": "0.07",
+      "time": "0.12",
       "statusCode": 200,
       "timeout": 60000
     },
@@ -2883,10 +2882,9 @@
       "modelName": "nemotron-3.5-bolt-e4b",
       "type": "chat",
       "endpoint": "/v1/chat/completions",
-      "success": false,
-      "time": "0.12",
-      "statusCode": 400,
-      "error": "Function id '9fd8dea3-511e-4771-bafb-e6f207d11cc8': DEGRADED function cannot be invoked",
+      "success": true,
+      "time": "0.28",
+      "statusCode": 200,
       "timeout": 30000
     },
     {
@@ -2896,7 +2894,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.08",
+      "time": "0.14",
       "statusCode": 410,
       "error": "The model 'mistralai/mistral-large-4-1t-a52b' has reached its end of life on 2026-12-15T09:00:00Z and is no longer available.",
       "timeout": 30000
@@ -2907,9 +2905,10 @@
       "modelName": "kimi-k3.1-pro",
       "type": "chat",
       "endpoint": "/v1/chat/completions",
-      "success": true,
-      "time": "15.44",
-      "statusCode": 200,
+      "success": false,
+      "time": "15.32",
+      "statusCode": 503,
+      "error": "{\"message\":\"router policy class \\\"default\\\" queue max_wait_ms limit reached (current=15001, limit=15",
       "timeout": 60000
     },
     {
@@ -2919,7 +2918,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.14",
+      "time": "0.15",
       "statusCode": 422,
       "error": "invalid extraction request; check model, messages, labels and parameters",
       "timeout": 60000
@@ -2931,7 +2930,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "1.82",
+      "time": "41.49",
       "statusCode": 200,
       "timeout": 60000
     },
@@ -2942,7 +2941,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.02",
+      "time": "0.03",
       "statusCode": 404,
       "error": "404 page not found\n",
       "timeout": 60000
@@ -2954,7 +2953,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "5.05",
+      "time": "0.54",
       "statusCode": 200,
       "timeout": 30000
     },
@@ -2965,7 +2964,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.02",
+      "time": "0.03",
       "statusCode": 404,
       "error": "404 page not found\n",
       "timeout": 60000
@@ -2977,7 +2976,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "0.44",
+      "time": "0.34",
       "statusCode": 200,
       "timeout": 30000
     }
