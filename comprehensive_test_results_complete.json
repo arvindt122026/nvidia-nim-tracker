@@ -1,14 +1,14 @@
 {
-  "testedAt": "2026-12-18T09:12:37.642Z",
+  "testedAt": "2026-12-19T08:55:20.698Z",
   "totalModels": 247,
   "tested": 247,
-  "working": 17,
-  "failed": 230,
+  "working": 11,
+  "failed": 236,
   "byType": {
     "chat": {
       "total": 212,
-      "working": 15,
-      "failed": 197
+      "working": 9,
+      "failed": 203
     },
     "rerank": {
       "total": 5,
@@ -387,7 +387,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.04",
+      "time": "0.05",
       "statusCode": 404,
       "error": "404 page not found\n",
       "timeout": 60000
@@ -1179,7 +1179,7 @@
       "type": "embed",
       "endpoint": "/v1/embeddings",
       "success": false,
-      "time": "0.04",
+      "time": "0.05",
       "statusCode": 410,
       "error": "The model 'nvidia/nv-embedcode-7b-v1' has reached its end of life on 2026-08-25T09:00:00Z and is no longer available.",
       "timeout": 60000
@@ -1275,7 +1275,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.04",
+      "time": "0.05",
       "statusCode": 410,
       "error": "The model 'microsoft/phi-4-mini-instruct' has reached its end of life on 2026-07-15T00:00:00Z and is no longer available.",
       "timeout": 30000
@@ -1335,7 +1335,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.05",
+      "time": "0.06",
       "statusCode": 404,
       "error": "Function id 'fb87651c-f7e4-430f-8f2e-dffcb6de1d4c' version 'null': Specified function in account 'ERjEBwJ7TOfEkxCqiu48S5EAXONAAjsGq_z2vpau5yM' is not found",
       "timeout": 60000
@@ -1599,7 +1599,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.04",
+      "time": "0.05",
       "statusCode": 410,
       "error": "The model 'nvidia/nemotron-mini-4b-instruct' has reached its end of life on 2026-08-26T09:00:00Z and is no longer available.",
       "timeout": 30000
@@ -2127,7 +2127,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.06",
+      "time": "0.07",
       "statusCode": 404,
       "error": "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'ERjEBwJ7TOfEkxCqiu48S5EAXONAAjsGq_z2vpau5yM'",
       "timeout": 30000
@@ -2139,7 +2139,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.07",
+      "time": "0.06",
       "statusCode": 404,
       "error": "Function 'c322f327-55a3-4af3-a91f-c757e2b8b135': Not found for account 'ERjEBwJ7TOfEkxCqiu48S5EAXONAAjsGq_z2vpau5yM'",
       "timeout": 30000
@@ -2331,7 +2331,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.05",
+      "time": "0.04",
       "statusCode": 410,
       "error": "The model 'mistralai/mixtral-8x22b-v0.1' has reached its end of life on 2026-11-15T00:00:00Z and is no longer available.",
       "timeout": 30000
@@ -2367,7 +2367,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.05",
+      "time": "0.04",
       "statusCode": 400,
       "error": "Function id '847b6e53-0133-452d-ab85-d7acf3ace723': DEGRADED function cannot be invoked",
       "timeout": 60000
@@ -2379,7 +2379,7 @@
       "type": "embed",
       "endpoint": "/v1/embeddings",
       "success": false,
-      "time": "0.07",
+      "time": "0.06",
       "statusCode": 404,
       "error": "Function '09c64e32-2b65-4892-a285-2f585408d118': Not found for account 'ERjEBwJ7TOfEkxCqiu48S5EAXONAAjsGq_z2vpau5yM'",
       "timeout": 60000
@@ -2451,7 +2451,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "0.29",
+      "time": "1.00",
       "statusCode": 200,
       "timeout": 30000
     },
@@ -2462,7 +2462,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "1.07",
+      "time": "0.47",
       "statusCode": 200,
       "timeout": 60000
     },
@@ -2569,7 +2569,7 @@
       "type": "embed",
       "endpoint": "/v1/embeddings",
       "success": false,
-      "time": "0.07",
+      "time": "0.06",
       "statusCode": 404,
       "error": "Function '1528a0ad-205a-46ac-a783-94e2372586a9': Not found for account 'ERjEBwJ7TOfEkxCqiu48S5EAXONAAjsGq_z2vpau5yM'",
       "timeout": 60000
@@ -2665,7 +2665,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "0.16",
+      "time": "0.17",
       "statusCode": 200,
       "timeout": 60000
     },
@@ -2700,7 +2700,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "2.28",
+      "time": "0.94",
       "statusCode": 200,
       "timeout": 30000
     },
@@ -2710,9 +2710,9 @@
       "modelName": "riva-translate-4b-instruct-v2",
       "type": "chat",
       "endpoint": "/v1/chat/completions",
-      "success": true,
-      "time": "0.28",
-      "statusCode": 200,
+      "success": false,
+      "time": "30.00",
+      "error": "TIMEOUT",
       "timeout": 30000
     },
     {
@@ -2722,7 +2722,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.04",
+      "time": "0.14",
       "statusCode": 410,
       "error": "The model 'deepseek-ai/deepseek-v4-flash-0731' has reached its end of life on 2026-09-21T08:00:00Z and is no longer available.",
       "timeout": 120000
@@ -2734,7 +2734,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.04",
+      "time": "0.14",
       "statusCode": 410,
       "error": "The model 'meta/muse-glimmer-30b' has reached its end of life on 2026-11-24T09:00:00Z and is no longer available.",
       "timeout": 60000
@@ -2746,7 +2746,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "0.25",
+      "time": "0.35",
       "statusCode": 200,
       "timeout": 30000
     },
@@ -2792,9 +2792,9 @@
       "modelName": "glm-5.3-flash",
       "type": "chat",
       "endpoint": "/v1/chat/completions",
-      "success": true,
-      "time": "11.26",
-      "statusCode": 200,
+      "success": false,
+      "time": "100.03",
+      "error": "TIMEOUT",
       "timeout": 60000
     },
     {
@@ -2804,7 +2804,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.04",
+      "time": "0.13",
       "statusCode": 410,
       "error": "The model 'z-ai/glm-5.3' has reached its end of life on 2026-10-28T08:00:00Z and is no longer available.",
       "timeout": 60000
@@ -2816,7 +2816,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.04",
+      "time": "0.13",
       "statusCode": 410,
       "error": "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available.",
       "timeout": 120000
@@ -2827,9 +2827,9 @@
       "modelName": "step-5-preview",
       "type": "chat",
       "endpoint": "/v1/chat/completions",
-      "success": true,
-      "time": "15.55",
-      "statusCode": 200,
+      "success": false,
+      "time": "100.09",
+      "error": "TIMEOUT",
       "timeout": 60000
     },
     {
@@ -2839,7 +2839,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "0.69",
+      "time": "0.53",
       "statusCode": 200,
       "timeout": 90000
     },
@@ -2850,7 +2850,7 @@
       "type": "embed",
       "endpoint": "/v1/embeddings",
       "success": true,
-      "time": "0.18",
+      "time": "0.23",
       "statusCode": 200,
       "timeout": 30000
     },
@@ -2861,7 +2861,7 @@
       "type": "embed",
       "endpoint": "/v1/embeddings",
       "success": true,
-      "time": "0.26",
+      "time": "0.21",
       "statusCode": 200,
       "timeout": 60000
     },
@@ -2871,9 +2871,9 @@
       "modelName": "minimax-m3.1-flash",
       "type": "chat",
       "endpoint": "/v1/chat/completions",
-      "success": true,
-      "time": "1.10",
-      "statusCode": 200,
+      "success": false,
+      "time": "30.00",
+      "error": "TIMEOUT",
       "timeout": 30000
     },
     {
@@ -2882,9 +2882,9 @@
       "modelName": "nemotron-3.5-bolt-e4b",
       "type": "chat",
       "endpoint": "/v1/chat/completions",
-      "success": true,
-      "time": "0.27",
-      "statusCode": 200,
+      "success": false,
+      "time": "30.08",
+      "error": "TIMEOUT",
       "timeout": 30000
     },
     {
@@ -2894,7 +2894,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.04",
+      "time": "0.14",
       "statusCode": 410,
       "error": "The model 'mistralai/mistral-large-4-1t-a52b' has reached its end of life on 2026-12-15T09:00:00Z and is no longer available.",
       "timeout": 30000
@@ -2905,9 +2905,9 @@
       "modelName": "kimi-k3.1-pro",
       "type": "chat",
       "endpoint": "/v1/chat/completions",
-      "success": true,
-      "time": "10.63",
-      "statusCode": 200,
+      "success": false,
+      "time": "60.11",
+      "error": "TIMEOUT",
       "timeout": 60000
     },
     {
@@ -2917,9 +2917,8 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.23",
-      "statusCode": 422,
-      "error": "invalid extraction request; check model, messages, labels and parameters",
+      "time": "60.10",
+      "error": "TIMEOUT",
       "timeout": 60000
     },
     {
@@ -2929,7 +2928,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "0.65",
+      "time": "24.88",
       "statusCode": 200,
       "timeout": 60000
     },
@@ -2952,7 +2951,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "0.64",
+      "time": "11.40",
       "statusCode": 200,
       "timeout": 30000
     },
@@ -2975,7 +2974,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "0.36",
+      "time": "0.41",
       "statusCode": 200,
       "timeout": 30000
     }
