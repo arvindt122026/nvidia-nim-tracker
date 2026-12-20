@@ -6,20 +6,9 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "1.00",
+    "time": "0.22",
     "statusCode": 200,
     "timeout": 30000
-  },
-  {
-    "model": "nvidia/nemotron-3-ultra-550b-a55b",
-    "publisher": "nvidia",
-    "modelName": "nemotron-3-ultra-550b-a55b",
-    "type": "chat",
-    "endpoint": "/v1/chat/completions",
-    "success": true,
-    "time": "0.47",
-    "statusCode": 200,
-    "timeout": 60000
   },
   {
     "model": "poolside/laguna-xs-2.1",
@@ -28,20 +17,9 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.17",
+    "time": "4.09",
     "statusCode": 200,
     "timeout": 60000
-  },
-  {
-    "model": "nvidia/ising-calibration-1.5-31b",
-    "publisher": "nvidia",
-    "modelName": "ising-calibration-1.5-31b",
-    "type": "chat",
-    "endpoint": "/v1/chat/completions",
-    "success": true,
-    "time": "0.94",
-    "statusCode": 200,
-    "timeout": 30000
   },
   {
     "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
@@ -50,7 +28,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.35",
+    "time": "0.30",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -66,46 +44,13 @@
     "timeout": 90000
   },
   {
-    "model": "nvidia/nemotron-3.5-embed-1b",
-    "publisher": "nvidia",
-    "modelName": "nemotron-3.5-embed-1b",
-    "type": "embed",
-    "endpoint": "/v1/embeddings",
-    "success": true,
-    "time": "0.23",
-    "statusCode": 200,
-    "timeout": 30000
-  },
-  {
-    "model": "nvidia/nemotron-3.5-embed-8b",
-    "publisher": "nvidia",
-    "modelName": "nemotron-3.5-embed-8b",
-    "type": "embed",
-    "endpoint": "/v1/embeddings",
-    "success": true,
-    "time": "0.21",
-    "statusCode": 200,
-    "timeout": 60000
-  },
-  {
-    "model": "thinkingmachines/inkling-2-small",
-    "publisher": "thinkingmachines",
-    "modelName": "inkling-2-small",
-    "type": "chat",
-    "endpoint": "/v1/chat/completions",
-    "success": true,
-    "time": "24.88",
-    "statusCode": 200,
-    "timeout": 60000
-  },
-  {
     "model": "thinkingmachines/inkling-2-mini",
     "publisher": "thinkingmachines",
     "modelName": "inkling-2-mini",
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "11.40",
+    "time": "17.23",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -116,7 +61,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.41",
+    "time": "0.74",
     "statusCode": 200,
     "timeout": 30000
   }
