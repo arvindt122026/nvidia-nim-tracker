@@ -6,7 +6,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.30",
+    "time": "0.28",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -17,7 +17,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "4.41",
+    "time": "8.40",
     "statusCode": 200,
     "timeout": 60000
   },
@@ -28,7 +28,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.36",
+    "time": "0.17",
     "statusCode": 200,
     "timeout": 30000
   },
@@ -39,20 +39,20 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "0.53",
+    "time": "0.36",
     "statusCode": 200,
     "timeout": 90000
   },
   {
-    "model": "thinkingmachines/inkling-2-small",
+    "model": "thinkingmachines/inkling-2-mini",
     "publisher": "thinkingmachines",
-    "modelName": "inkling-2-small",
+    "modelName": "inkling-2-mini",
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "5.18",
+    "time": "0.60",
     "statusCode": 200,
-    "timeout": 60000
+    "timeout": 30000
   },
   {
     "model": "qwen/qwen4-35b-a3b",
@@ -61,7 +61,7 @@
     "type": "chat",
     "endpoint": "/v1/chat/completions",
     "success": true,
-    "time": "16.09",
+    "time": "1.33",
     "statusCode": 200,
     "timeout": 30000
   }
