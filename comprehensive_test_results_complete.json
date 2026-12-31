@@ -1,14 +1,14 @@
 {
-  "testedAt": "2026-12-30T10:22:00.275Z",
+  "testedAt": "2026-12-31T10:15:58.947Z",
   "totalModels": 247,
   "tested": 247,
-  "working": 7,
-  "failed": 240,
+  "working": 8,
+  "failed": 239,
   "byType": {
     "chat": {
       "total": 212,
-      "working": 7,
-      "failed": 205
+      "working": 8,
+      "failed": 204
     },
     "rerank": {
       "total": 5,
@@ -411,7 +411,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.04",
+      "time": "0.06",
       "statusCode": 404,
       "error": "Function 'e199b43b-6c62-4a63-9379-f60e1a953236': Not found for account 'ERjEBwJ7TOfEkxCqiu48S5EAXONAAjsGq_z2vpau5yM'",
       "timeout": 60000
@@ -675,7 +675,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.02",
+      "time": "0.01",
       "statusCode": 404,
       "error": "404 page not found\n",
       "timeout": 60000
@@ -975,7 +975,7 @@
       "type": "embed",
       "endpoint": "/v1/embeddings",
       "success": false,
-      "time": "0.05",
+      "time": "0.04",
       "statusCode": 404,
       "error": "Function '6cb5bc77-9adc-48ac-85e2-c0ebceda934f': Not found for account 'ERjEBwJ7TOfEkxCqiu48S5EAXONAAjsGq_z2vpau5yM'",
       "timeout": 30000
@@ -1179,7 +1179,7 @@
       "type": "embed",
       "endpoint": "/v1/embeddings",
       "success": false,
-      "time": "0.02",
+      "time": "0.01",
       "statusCode": 410,
       "error": "The model 'nvidia/nv-embedcode-7b-v1' has reached its end of life on 2026-08-25T09:00:00Z and is no longer available.",
       "timeout": 60000
@@ -1335,9 +1335,9 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.03",
-      "statusCode": 404,
-      "error": "Function id 'fb87651c-f7e4-430f-8f2e-dffcb6de1d4c' version 'null': Specified function in account 'ERjEBwJ7TOfEkxCqiu48S5EAXONAAjsGq_z2vpau5yM' is not found",
+      "time": "0.01",
+      "statusCode": 502,
+      "error": "Upstream request failed.",
       "timeout": 60000
     },
     {
@@ -1515,7 +1515,7 @@
       "type": "vision-multimodal",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.01",
+      "time": "0.02",
       "statusCode": 410,
       "error": "The model 'meta/llama-3.2-11b-vision-instruct' has reached its end of life on 2026-11-05T09:00:00Z and is no longer available.",
       "timeout": 30000
@@ -2127,9 +2127,9 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.04",
-      "statusCode": 404,
-      "error": "Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'ERjEBwJ7TOfEkxCqiu48S5EAXONAAjsGq_z2vpau5yM'",
+      "time": "0.01",
+      "statusCode": 502,
+      "error": "Upstream request failed.",
       "timeout": 30000
     },
     {
@@ -2139,7 +2139,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.05",
+      "time": "0.03",
       "statusCode": 404,
       "error": "Function 'c322f327-55a3-4af3-a91f-c757e2b8b135': Not found for account 'ERjEBwJ7TOfEkxCqiu48S5EAXONAAjsGq_z2vpau5yM'",
       "timeout": 30000
@@ -2451,7 +2451,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "0.29",
+      "time": "0.36",
       "statusCode": 200,
       "timeout": 30000
     },
@@ -2462,7 +2462,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "0.32",
+      "time": "0.36",
       "statusCode": 200,
       "timeout": 60000
     },
@@ -2533,7 +2533,7 @@
       "type": "embed",
       "endpoint": "/v1/embeddings",
       "success": false,
-      "time": "0.05",
+      "time": "0.04",
       "statusCode": 404,
       "error": "Function '6caf65cf-1c3a-4823-89a5-21b821640d99': Not found for account 'ERjEBwJ7TOfEkxCqiu48S5EAXONAAjsGq_z2vpau5yM'",
       "timeout": 60000
@@ -2700,7 +2700,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.02",
+      "time": "0.01",
       "statusCode": 400,
       "error": "Function id '499210d3-3bf7-44bf-88b5-9460edfa8a38': DEGRADED function cannot be invoked",
       "timeout": 30000
@@ -2735,7 +2735,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.04",
+      "time": "0.02",
       "statusCode": 410,
       "error": "The model 'meta/muse-glimmer-30b' has reached its end of life on 2026-11-24T09:00:00Z and is no longer available.",
       "timeout": 60000
@@ -2747,7 +2747,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "0.19",
+      "time": "0.27",
       "statusCode": 200,
       "timeout": 30000
     },
@@ -2794,7 +2794,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "99.94",
+      "time": "100.09",
       "error": "TIMEOUT",
       "timeout": 60000
     },
@@ -2817,7 +2817,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.03",
+      "time": "0.08",
       "statusCode": 410,
       "error": "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available.",
       "timeout": 120000
@@ -2829,7 +2829,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "99.97",
+      "time": "100.00",
       "error": "TIMEOUT",
       "timeout": 60000
     },
@@ -2840,7 +2840,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "0.42",
+      "time": "0.40",
       "statusCode": 200,
       "timeout": 90000
     },
@@ -2851,9 +2851,8 @@
       "type": "embed",
       "endpoint": "/v1/embeddings",
       "success": false,
-      "time": "0.03",
-      "statusCode": 400,
-      "error": "Function id 'df5396b2-ecdb-45f0-9a79-d1cc9a18d769': DEGRADED function cannot be invoked",
+      "time": "30.03",
+      "error": "TIMEOUT",
       "timeout": 30000
     },
     {
@@ -2863,7 +2862,7 @@
       "type": "embed",
       "endpoint": "/v1/embeddings",
       "success": false,
-      "time": "0.02",
+      "time": "0.04",
       "statusCode": 400,
       "error": "Function id '74e6ba8f-affb-4847-80e5-1d0a79d3b834': DEGRADED function cannot be invoked",
       "timeout": 60000
@@ -2875,8 +2874,9 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "30.00",
-      "error": "TIMEOUT",
+      "time": "0.09",
+      "statusCode": 502,
+      "error": "Upstream request failed.",
       "timeout": 30000
     },
     {
@@ -2886,7 +2886,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "30.17",
+      "time": "30.00",
       "error": "TIMEOUT",
       "timeout": 30000
     },
@@ -2897,7 +2897,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.03",
+      "time": "0.01",
       "statusCode": 410,
       "error": "The model 'mistralai/mistral-large-4-1t-a52b' has reached its end of life on 2026-12-15T09:00:00Z and is no longer available.",
       "timeout": 30000
@@ -2909,7 +2909,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "60.03",
+      "time": "60.02",
       "error": "TIMEOUT",
       "timeout": 60000
     },
@@ -2930,10 +2930,9 @@
       "modelName": "inkling-2-small",
       "type": "chat",
       "endpoint": "/v1/chat/completions",
-      "success": false,
-      "time": "0.22",
-      "statusCode": 529,
-      "error": "{\"message\":\"Service temporarily overloaded\",\"type\":\"Overloaded\",\"code\":529}",
+      "success": true,
+      "time": "0.35",
+      "statusCode": 200,
       "timeout": 60000
     },
     {
@@ -2943,7 +2942,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.03",
+      "time": "0.04",
       "statusCode": 404,
       "error": "404 page not found\n",
       "timeout": 60000
@@ -2955,7 +2954,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "0.32",
+      "time": "0.98",
       "statusCode": 200,
       "timeout": 30000
     },
@@ -2966,7 +2965,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": false,
-      "time": "0.01",
+      "time": "0.00",
       "statusCode": 404,
       "error": "404 page not found\n",
       "timeout": 60000
@@ -2978,7 +2977,7 @@
       "type": "chat",
       "endpoint": "/v1/chat/completions",
       "success": true,
-      "time": "0.73",
+      "time": "5.01",
       "statusCode": 200,
       "timeout": 30000
     }
